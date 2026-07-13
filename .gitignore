@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-server/
+.env
+.env.local
+.DS_Store
+coverage/
+playwright-report/
+test-results/
+data/cache/
+data/settings.json
+data/tokens.json

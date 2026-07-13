@@ -1,0 +1,66 @@
+{
+  "display": {
+    "theme": "grand-central",
+    "soundEnabled": false,
+    "reduceMotion": false,
+    "brightness": 85
+  },
+  "location": {
+    "label": "New York",
+    "latitude": 40.7128,
+    "longitude": -74.006,
+    "timezone": "America/New_York",
+    "temperatureUnit": "fahrenheit"
+  },
+  "sports": {
+    "teams": [
+      {
+        "label": "Mets",
+        "provider": "thesportsdb",
+        "league": "MLB",
+        "teamId": "135275"
+      },
+      {
+        "label": "Jets",
+        "provider": "thesportsdb",
+        "league": "NFL",
+        "teamId": "134921"
+      },
+      {
+        "label": "Knicks",
+        "provider": "thesportsdb",
+        "league": "NBA",
+        "teamId": "134862"
+      },
+      {
+        "label": "UConn MBB",
+        "provider": "thesportsdb",
+        "league": "NCAA Division I Basketball Mens",
+        "teamId": "138703"
+      }
+    ]
+  },
+  "news": {
+    "feeds": [
+      {
+        "label": "NPR",
+        "url": "https://feeds.npr.org/1001/rss.xml"
+      },
+      {
+        "label": "AP Top News",
+        "url": "https://rsshub.app/apnews/topics/apf-topnews"
+      }
+    ],
+    "maxItems": 8
+  },
+  "google": {
+    "calendarIds": ["primary"],
+    "driveFolderId": "",
+    "photoRefreshMinutes": 60
+  },
+  "dashboard": {
+    "photoSeconds": 18,
+    "headlineSeconds": 9,
+    "refreshSeconds": 300
+  }
+}

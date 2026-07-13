@@ -1,0 +1,17 @@
+[Unit]
+Description=DeskHub dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/deskhub
+Environment=NODE_ENV=production
+Environment=PORT=4173
+ExecStart=/usr/bin/npm start
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

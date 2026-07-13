@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=DeskHub Kiosk
+Comment=Open DeskHub full-screen
+Exec=sh -lc 'exec "$(command -v chromium || command -v chromium-browser)" --kiosk --noerrdialogs --disable-infobars --disable-session-crashed-bubble --no-first-run --password-store=basic --user-data-dir="$HOME/.config/deskhub-chromium" --check-for-update-interval=31536000 http://localhost:4173'
+Terminal=false
